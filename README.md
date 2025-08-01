@@ -4,8 +4,7 @@ A powerful, single-page web application for designers and developers to discover
 
 🌐 **Live Demo & Screenshot**  
 ➡️ View Live Site Here (https://font-previewer-bro.vercel.app/)  
-![alt text](/res/image/image.png)  
-(Replace with a path to your screenshot)
+![alt text](/res/image/image.png) 
 
 ---
 
