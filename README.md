@@ -3,8 +3,8 @@
 A powerful, single-page web application for designers and developers to discover, preview, and compare Google Fonts in a real-time, highly-customizable environment.
 
 🌐 **Live Demo & Screenshot**  
-➡️ View Live Site Here (Replace with your actual URL)  
-![alt text](/path/to/your/screenshot.png)  
+➡️ View Live Site Here (https://font-previewer-bro.vercel.app/)  
+![alt text](/res/image/image.png)  
 (Replace with a path to your screenshot)
 
 ---

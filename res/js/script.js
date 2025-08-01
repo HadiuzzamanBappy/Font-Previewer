@@ -222,6 +222,8 @@ document.addEventListener('DOMContentLoaded', () => {
                             <div class="btn-group" role="group">
                                 <button class="btn btn-sm btn-outline-secondary layout-demo-btn" title="Layout Demo"><i class="bi bi-layout-text-window-reverse"></i></button>
                                 <button class="btn btn-sm btn-outline-secondary copy-css-btn" title="Copy CSS"><i class="bi bi-clipboard"></i></button>
+                                <!-- NEW BUTTON TO COPY @IMPORT TAG -->
+                                <button class="btn btn-sm btn-outline-secondary copy-import-btn" title="Copy @import Rule"><i class="bi bi-code-slash"></i></button>
                                 <button class="btn btn-sm btn-outline-secondary glyph-btn" title="View Glyphs"><i class="bi bi-grid-1x2"></i></button>
                             </div>
                         </div>
@@ -329,6 +331,12 @@ document.addEventListener('DOMContentLoaded', () => {
             const category = allFonts.find(f => f.family === fontFamily)?.category || 'sans-serif';
             const css = `font-family: '${fontFamily}', ${category};\nfont-weight: ${weight};\n${style}`.trim();
             navigator.clipboard.writeText(css).then(() => showToast('Copied!', 'CSS rule copied.'));
+        } else if (btn.classList.contains('copy-import-btn')) {
+            const encodedFontName = fontFamily.replace(/ /g, '+');
+            const importUrl = `https://fonts.googleapis.com/css2?family=${encodedFontName}:ital,wght@0,100..900;1,100..900&display=swap`;
+            const importRule = `@import url('${importUrl}');`;
+            navigator.clipboard.writeText(importRule).then(() => showToast('Copied!', '@import rule copied.'));
+
         }
         else if (btn.classList.contains('glyph-btn')) showGlyphModal(fontFamily);
         else if (btn.classList.contains('layout-demo-btn')) {

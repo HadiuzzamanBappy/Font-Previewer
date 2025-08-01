@@ -2,77 +2,74 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
 
-/* --- 🎨 CUSTOM WARM THEMES 🎨 --- */
+/* Custom Themes */
 :root {
     --app-font-family: 'Inter', sans-serif;
 
-    /* -- Light Theme Colors -- */
-    --warm-light-bg: #fcfbf8;
-    /* Paper */
-    --warm-light-text: #4f4637;
-    /* Dark Stone */
+    /* Light Theme */
+    --warm-light-bg: #F5F1FA;
+    --warm-light-text: #4C3A69;
     --warm-light-card-bg: #ffffff;
-    /* White */
-    --warm-light-border: #e7e5e4;
-    /* Light Gray */
-    --warm-light-accent-rgb: 217, 119, 6;
-    /* Amber */
+    --warm-light-border: #E9E4F0;
+    --warm-light-accent-rgb: 159, 115, 222;
 
-    /* -- Dark Theme Colors -- */
-    --warm-dark-bg: #1c1917;
-    /* Dark Stone BG */
-    --warm-dark-text: #e7e5e4;
-    /* Light Gray Text */
-    --warm-dark-card-bg: #292524;
-    /* Card BG */
-    --warm-dark-border: #44403c;
-    /* Border */
-    --warm-dark-accent-rgb: 251, 191, 36;
-    /* Light Amber */
+    /* Dark Theme */
+    --warm-dark-bg: #1D1726;
+    --warm-dark-text: #E9E4F0;
+    --warm-dark-card-bg: #2E263D;
+    --warm-dark-border: #413554;
+    --warm-dark-accent-rgb: 192, 152, 236;
 }
 
-/* --- Warm Light Theme Overrides --- */
 [data-bs-theme="warm-light"] {
     --bs-body-bg: var(--warm-light-bg);
     --bs-body-color: var(--warm-light-text);
     --bs-primary-rgb: var(--warm-light-accent-rgb);
-    --bs-secondary-color: rgba(79, 70, 55, 0.75);
+    --bs-secondary-color: rgba(76, 58, 105, 0.75);
     --bs-tertiary-bg: var(--warm-light-card-bg);
     --bs-border-color: var(--warm-light-border);
     --bs-link-color-rgb: var(--warm-light-accent-rgb);
-    --bs-link-hover-color-rgb: 161, 86, 2;
+    --bs-link-hover-color-rgb: 121, 80, 186;
+    
+    .accordion{
     --bs-accordion-button-color: var(--warm-light-text);
     --bs-accordion-bg: var(--warm-light-card-bg);
     --bs-accordion-border-color: var(--warm-light-border);
-    --bs-accordion-active-bg: #fffbeb;
-    --bs-accordion-active-color: #92400e;
-    /* Toast & Pagination */
-    --bs-toast-bg: var(--warm-light-card-bg);
-    --bs-toast-header-bg: var(--warm-light-bg);
-    --bs-pagination-bg: var(--warm-light-card-bg);
-    --bs-pagination-border-color: var(--warm-light-border);
+    --bs-accordion-active-bg: #F4ECFF;
+    --bs-accordion-active-color: #714fb0;
+    }
+
+    .toast{
+        --bs-toast-bg: var(--warm-light-card-bg);
+        --bs-toast-header-bg: var(--warm-light-bg);
+    }
+    .pagination{
+        --bs-pagination-bg: var(--warm-light-card-bg);
+        --bs-pagination-border-color: var(--warm-light-border);
+    }
 }
 
-/* --- Warm Dark Theme Overrides --- */
 [data-bs-theme="warm-dark"] {
     --bs-body-bg: var(--warm-dark-bg);
     --bs-body-color: var(--warm-dark-text);
     --bs-primary-rgb: var(--warm-dark-accent-rgb);
-    --bs-secondary-color: rgba(231, 229, 228, 0.75);
+    --bs-secondary-color: rgba(233, 228, 240, 0.75);
     --bs-tertiary-bg: var(--warm-dark-card-bg);
     --bs-border-color: var(--warm-dark-border);
     --bs-border-color-translucent: rgba(255, 255, 255, 0.15);
     --bs-link-color-rgb: var(--warm-dark-accent-rgb);
-    --bs-link-hover-color-rgb: 252, 211, 77;
-    --bs-accordion-button-color: var(--warm-dark-text);
-    --bs-accordion-bg: var(--warm-dark-card-bg);
-    --bs-accordion-border-color: var(--warm-dark-border);
-    --bs-accordion-active-bg: #3f3c3a;
-    --bs-accordion-active-color: #fde68a;
-    --bs-body-color-rgb: 231, 229, 228;
-    --bs-tertiary-bg-rgb: 41, 37, 36;
+    --bs-link-hover-color-rgb: 211, 185, 243;
+    --bs-body-color-rgb: 233, 228, 240;
+    --bs-tertiary-bg-rgb: 46, 38, 61;
     --bs-btn-close-color: var(--warm-dark-text);
-    /* Fix for close buttons */
+
+    .accordion {
+        --bs-accordion-button-color: var(--warm-dark-text);
+        --bs-accordion-bg: var(--warm-dark-card-bg);
+        --bs-accordion-border-color: var(--warm-dark-border);
+        --bs-accordion-active-bg: #382d47;
+        --bs-accordion-active-color: #d3bcf2;
+    }
 
     .pagination {
         --bs-pagination-color: var(--bs-body-color);
@@ -91,14 +88,6 @@
         --bs-toast-header-bg: var(--warm-dark-bg);
         --bs-toast-header-color: var(--warm-dark-text);
         --bs-toast-border-color: var(--warm-dark-border);
-    }
-
-    #tooltip1[data-bs-toggle="tooltip"] {
-        --bs-tooltip-bg: #ff4081;
-        /* pink background */
-        --bs-tooltip-color: #ffffff;
-        /* white text */
-        --bs-tooltip-arrow-color: #ff4081;
     }
 
     .btn-close {
@@ -196,3 +185,4 @@ body {
 [data-bs-theme="warm-dark"] .demo-navbar a {
     color: var(--warm-dark-bg);
 }
+
